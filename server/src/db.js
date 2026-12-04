@@ -13,7 +13,9 @@ function addDaysISO(baseDate, offsetDays) {
   return `${y}-${m}-${day}`;
 }
 
-export function initDatabase(dbPath = path.resolve(__dirname, '../caresync.db')) {
+export function initDatabase(
+  dbPath = process.env.DATABASE_PATH || path.resolve(__dirname, '../caresync.db')
+) {
   const db = new DatabaseSync(dbPath);
   db.exec('PRAGMA foreign_keys = ON;');
 
