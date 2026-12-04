@@ -1,0 +1,15 @@
+{
+  "name": "caresync-healthcare-appointment-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareSync - Healthcare Appointment Scheduling, Calendar Integration, Reminders & Patient/Doctor Profiles",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "test": "node --test server/tests/api.test.js"
+  }
+}
